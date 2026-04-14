@@ -1,0 +1,8 @@
+# LiDAR startup file
+
+sudo vim ~/.bashrc
+
+export RPLIDAR_TYPE=s1
+
+source ~/.bashrc
+
