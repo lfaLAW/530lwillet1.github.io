@@ -1,8 +1,23 @@
-# LiDAR startup file
+# do before LiDAR startup file
 
 sudo vim ~/.bashrc
 
 export RPLIDAR_TYPE=s1
 
 source ~/.bashrc
+
+# Remap USB port
+
+# ls -1/dev |grep ttyUSB
+# sudo chmod 777 /dev/ttyUSB0
+# ./scripts/create_udev_rules.sh
+# ls -1 /dev | grep ttyUSB
+
+# lidar startup 
+
+roslaunch rplidar_ros view_rplidar.launch
+
+# to get and print lidar data
+
+Rosrun rplidar NodeClient 
 
